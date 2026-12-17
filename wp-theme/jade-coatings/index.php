@@ -359,6 +359,12 @@ if (in_array(strtolower($request_path), $valid_sections) || preg_match('#^produc
             <p class="mt-3 text-gray-600 leading-relaxed">
               Based in Biyagama, Sri Lanka, our operations deliver state-of-the-art formulations across two main sectors: architectural & domestic wood and masonry coatings, and high-performance industrial corrosion & tyre manufacturing solutions.
             </p>
+            <div class="mt-7">
+              <a href="https://officialumeshmabatuwana27-commits.github.io/jade-website/assests/Jade%20Profile%20Book.pdf" download="Jade Profile Book.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-[#00A651] hover:bg-[#008F45] text-white font-bold text-sm shadow-lg shadow-[#00A651]/25 transition-all hover:scale-[1.02] active:scale-95">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                <span>Download Brochure (PDF)</span>
+              </a>
+            </div>
           </div>
           <div class="bg-[#EBF8F2] rounded-3xl p-8 border border-emerald-100 relative overflow-hidden shadow-sm">
             <h3 class="text-xl font-bold text-[#074626] font-bold tracking-tight mb-4">Our Core Commitments</h3>
